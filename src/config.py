@@ -16,5 +16,3 @@ def load_config() -> Config:
     if not token:
         raise ValueError("BOT_TOKEN environment variable is not set")
     return Config(bot_token=token)
-
-......
