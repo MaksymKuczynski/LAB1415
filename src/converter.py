@@ -2,6 +2,7 @@ from typing import Dict
 
 
 def convert_currency(amount: float, from_currency: str, to_currency: str, rates: Dict[str, float]) -> float:
+    """Конвертує суму з from_currency у to_currency через курс до UAH."""
     if amount < 0:
         raise ValueError("Сума не може бути від'ємною")
 
